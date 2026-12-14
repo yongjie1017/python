@@ -27,6 +27,8 @@
    文件：`20244080321_王永杰_hw06.ipynb`
    数据：Chinook_Sqlite.sqlite
          big10.db
+10. exp06：实验六
+   文件：`20244080321_王永杰_exp06.ipynb`
 
 ## 运行说明
 克隆仓库到本地，使用 VS Code + Jupyter 打开对应的 `.ipynb` 文件，重启内核并全部运行。
